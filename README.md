@@ -4,13 +4,15 @@ DriveVoice
 **Offline bilingual voice control for Euro Truck Simulator 2.**  
 **《欧洲卡车模拟2》离线中英双语语音助手。**
 
-**Download / 下载：** [Latest Release / 最新版本](https://github.com/questtz/DriveVoice-of-Euro-Truck-SImulator-2/releases/latest) · **Current / 当前版本：** v0.4.16
+**Download / 下载：** [Latest Release / 最新版本](https://github.com/questtz/DriveVoice-of-Euro-Truck-SImulator-2/releases/latest) · **Current / 当前版本：** v0.4.17
 
 ---
 
 ## English
 
 DriveVoice is a free, portable, offline voice assistant for Euro Truck Simulator 2. Two small Vosk speech-recognition models (Chinese and English) run entirely on your CPU — no account, no internet connection during normal use, and no recordings are saved. Just say **“Hey truck”** or **“小欧”** and drive.
+
+The local lightweight speech model has limited recognition accuracy, so please try to speak clearly and with standard pronunciation.
 
 ### Highlights
 
@@ -67,6 +69,8 @@ Speech is processed locally. No cloud service, no account, no telemetry, and no 
 ## 中文
 
 **DriveVoice** 是一款面向《欧洲卡车模拟2》的免费便携式离线语音助手。喊 **“小欧”** 或 **“Hey truck”**，即可用语音控制灯光、雨刮、遮阳板、车窗、喇叭、缓速器、巡航、车桥、视角、导航和 HUD 等 67 条口令。语音识别由本机 CPU 上的 Vosk 中英文小型模型完成，无需账号、无需联网，也不保存录音。
+
+本地语音小模型识别度不是很高，所以要尽量保证发音清晰标准
 
 ### 功能亮点
 
